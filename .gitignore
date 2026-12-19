@@ -1,0 +1,12 @@
+# Ignore files unless explicitly approved for publication
+/*
+
+# Repository documentation and source code
+!/.gitignore
+!/README.md
+!/Style_Stack_v2_Final.ipynb
+
+# Approved Style Stack mannequin asset
+!/assets/
+/assets/*
+!/assets/prepared_avatar_portfolio.png
